@@ -1,0 +1,14 @@
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\bubble\bin\Debug\net9.0\bubble.exe
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\bubble\bin\Debug\net9.0\bubble.deps.json
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\bubble\bin\Debug\net9.0\bubble.runtimeconfig.json
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\bubble\bin\Debug\net9.0\bubble.dll
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\bubble\bin\Debug\net9.0\bubble.pdb
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\bubble\obj\Debug\net9.0\bubble.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\bubble\obj\Debug\net9.0\bubble.AssemblyInfoInputs.cache
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\bubble\obj\Debug\net9.0\bubble.AssemblyInfo.cs
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\bubble\obj\Debug\net9.0\bubble.csproj.CoreCompileInputs.cache
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\bubble\obj\Debug\net9.0\bubble.dll
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\bubble\obj\Debug\net9.0\refint\bubble.dll
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\bubble\obj\Debug\net9.0\bubble.pdb
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\bubble\obj\Debug\net9.0\bubble.genruntimeconfig.cache
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\bubble\obj\Debug\net9.0\ref\bubble.dll
